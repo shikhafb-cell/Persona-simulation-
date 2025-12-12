@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arjun — Evolving Persona Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>Arjun — Living Persona Simulator</h1>
+    <p class="subtitle">Watch Arjun grow and change with every passing day.</p>
+
+    <div class="profile">
+      <h2>Current Status</h2>
+      <p><strong>Age:</strong> <span id="age"></span></p>
+      <p><strong>Occupation:</strong> <span id="job"></span></p>
+      <p><strong>Monthly Income:</strong> ₹<span id="income"></span></p>
+      <p><strong>Bank Balance:</strong> ₹<span id="balance"></span></p>
+      <p><strong>Risk Profile:</strong> <span id="risk"></span></p>
+      <p><strong>Life Events:</strong></p>
+      <ul id="events"></ul>
+    </div>
+
+    <div class="controls">
+      <button onclick="advanceDays(1)">Advance 1 Day</button>
+      <button onclick="advanceDays(7)">Advance 1 Week</button>
+      <button onclick="advanceDays(30)">Advance 1 Month</button>
+      <button onclick="advanceDays(365)">Advance 1 Year</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
